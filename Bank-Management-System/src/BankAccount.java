@@ -1,12 +1,16 @@
 public class BankAccount {
 
-    private String accountNumber;
-    private String name;
+    final private String accountNumber;
+    final private String name;
     private String address;
     private String phoneNumber;
     private double balance;
 
-    public BankAccount(String accNum, String name, String address, String ph_num, double balance){
+    public BankAccount(String accNum, String name, String address, String ph_num, double balance) throws IllegalArgumentException{
+
+        if(balance < 500){
+            throw new IllegalArgumentException("Please try again with minimum balance 500");
+        }
         this.accountNumber = accNum;
         this.name = name;
         this.address = address;
@@ -49,15 +53,15 @@ public class BankAccount {
         }
     }
 
-    public void withdraw(double amount){
-        if(amount <= 0){
-            System.out.println("Invalid amount");
-        }else if(amount > balance){
-            System.out.println("Insufficient balance");
+    public void withdraw(double amount) {
+        if (amount <= 0) {
+            throw new IllegalArgumentException("Amount must be positive");
         }
-        else{
-            balance = balance - amount;
-            System.out.println("withdraw successful");
+        if (amount > balance - 500) {
+            throw new IllegalArgumentException("Minimum balance of 500 must remain");
         }
+
+        balance -= amount;
+        System.out.println("Withdrawal successful");
     }
 }
