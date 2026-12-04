@@ -1,64 +1,92 @@
-Bank Management System
+# BankAccount Management System
 
-A Java-based console application that demonstrates fundamental banking operations through object-oriented programming principles.
+A console-based banking application developed using **Core Java** to demonstrate Object-Oriented Programming (OOP), encapsulation, exception handling, input validation, and object interaction.
 
-Overview
+## Project Overview
 
-The Bank Management System is designed to manage basic customer account information and perform essential banking operations such as deposits, withdrawals, and balance enquiries.
+The BankAccount Management System simulates basic banking operations. It allows users to create bank accounts, deposit money, withdraw money, transfer funds between accounts, and view account details.
 
-The project is being developed as a practical application of Java fundamentals, with an emphasis on encapsulation, data validation, and maintainable code structure.
+The application validates account information and maintains a minimum account balance of Rs. 500.
 
-Technology Stack
+## Features
 
-- **Programming Language:** Java
-- **IDE:** IntelliJ IDEA
-- **Development Concepts:** Object-Oriented Programming (OOP), Encapsulation, Data Validation
+- Create bank accounts with customer details.
+- Validate account number and customer name.
+- Deposit money into an account.
+- Withdraw money while maintaining the minimum balance.
+- Transfer funds between two bank accounts.
+- Update customer address and phone number.
+- Display account details and current balance.
+- Handle invalid operations using exception handling.
 
-Project Structure
+## Technologies Used
 
-```text
-Bank-Management-System/
-│
-└── src/
-    ├── BankAccount.java
-    └── BankMain.java
-```
+- Java
+- IntelliJ IDEA
+- Object-Oriented Programming
+- Java Exception Handling
 
-Features Implemented
+## Core Java Concepts Implemented
 
-- Account initialization using constructors
-- Secure handling of account details through encapsulation
-- Getter methods for accessing account information
-- Setter methods for updating customer address and phone number
-- Deposit operations with amount validation
-- Withdrawal operations with insufficient balance validation
-- Balance enquiry
+## Java Concepts Used
 
-Concepts Applied
+### Core Java Concepts
 
-- Classes and Objects
-- Constructors
-- Encapsulation
-- Access Modifiers
-- Getters and Setters
-- Conditional Statements
-- Methods
-- Basic Input Validation
+### Core Java Concepts Used
+
+- **Classes and Objects:** Created `BankAccount` objects to manage bank account details.
+- **Encapsulation:** Used private fields to protect account information.
+- **Constructors:** Initialized account details during object creation.
+- **Getters and Setters:** Provided controlled access to account information.
+- **`this` Keyword:** Referenced the current object's instance variables.
+- **`final` Keyword:** Prevented reassignment of the account number and account holder name.
+- **Exception Handling:** Handled invalid inputs and banking operations.
+- **Object Interaction:** Implemented fund transfers between different bank account objects.
+
+## Project Structure
+
+    BankAccount-Management/
+    ├── src/
+    │   ├── BankAccount.java
+    │   └── Main.java
+    └── README.md
+
+## How to Run
+
+1. Clone the repository.
+2. Open IntelliJ IDEA.
+3. Select File and then Open.
+4. Choose the project folder.
+5. Make sure a Java JDK is configured.
+6. Open Main.java inside the src folder.
+7. Click the Run button to execute the application.
+
+## Sample Operations
+
+The application supports the following operations:
+
+- Create two bank account objects.
+- Deposit Rs. 500.
+- Withdraw Rs. 1000.
+- Update the account address.
+- Transfer Rs. 500 to another account.
+- Display updated account details.
 
 ## Future Enhancements
 
-- Exception handling using Java's exception mechanism
-- Minimum balance validation
-- Menu-driven console interface
-- Transaction history
-- Enhanced account management
-- Improved input validation
+- Transaction history using ArrayList.
+- Multiple account management.
+- Menu-driven interface.
+- Database connectivity using JDBC.
+- Automated unit testing.
 
-## Project Status
+## Learning Outcomes
 
-**Currently in Development**
-
-The initial account management and transaction operations have been implemented. Further enhancements will focus on exception handling, validation, and improving the overall application functionality.
+- Practised Core Java programming.
+- Implemented encapsulation and constructors.
+- Understood object interaction.
+- Applied exception handling and input validation.
+- Worked with multiple objects in a Java application.
 
 ## Author
 
@@ -66,3 +94,8 @@ The initial account management and transaction operations have been implemented.
 
 Computer Science and Engineering Student
 
+**Project Type:** Core Java Practice Project
+
+---
+
+If you find this project useful, feel free to explore the repository!
